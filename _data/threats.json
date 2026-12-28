@@ -1436,7 +1436,7 @@
         },
         {
             "id": "TID-330",
-            "text": "Cryptographic Timing Side-Channel",
+            "text": "Cryptographic Timing Side Channel",
             "category": "application software",
             "properties": [
                 {
